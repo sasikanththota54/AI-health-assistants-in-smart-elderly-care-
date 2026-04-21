@@ -1,0 +1,1 @@
+An investigation to adoption of AI health assistants in smart elderly care using game theroy approach -The model simulates how adoption evolves over time based on key factors such as trust, perceived usefulness, cost, and risk and governance . A replicator dynamics framework is used to analyze how these factors influence the proportion of adopters
